@@ -39,6 +39,8 @@ Download the Online-MMSI annotations and follow the video preparation instructio
 
 To build the dataset with a different history length, see the [dataset guide](dataset/README.md#2-build-the-dataset).
 
+The [Social-IQ STI annotations (JSONL)](https://huggingface.co/datasets/Xinpeng-Li/Online_MMSI/resolve/main/supplemental/social_iq_sti/test.jsonl?download=true) contain the 125 speaking-target items from the cross-dataset evaluation in Appendix A.5.
+
 ## Train & Test
 
 #### Qwen2.5-VL-7B
